@@ -81,16 +81,16 @@ Developed as an AI/ML portfolio project.
 
 1. Application Dashboard
 
-"Dashboard" (images/screenshot1.png)
+"Dashboard" (images/Screenshot%202026-12-14%20205445.png)
 
 2. Resume Analysis
 
-"Resume Analysis" (images/screenshot2.png)
+"Resume Analysis" (images/Screenshot%202026-12-14%20205506.png)
 
 3. Skill Matching Results
 
-"Skill Matching" (images/screenshot3.png)
+"Skill Matching" (images/Screenshot%202026-12-14%20205529.png)
 
 4. Improvement Suggestions
 
-"Recommendations" (images/screenshot4.png)
+"Recommendations" (images/Screenshot%202026-12-14%20205547.png)
