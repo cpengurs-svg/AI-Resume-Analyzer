@@ -76,3 +76,21 @@ The skill matching component uses a predefined list of technical skills. NLP sim
 👩‍💻 Author
 
 Developed as an AI/ML portfolio project.
+
+📸 Project Screenshots
+
+1. Application Dashboard
+
+"Dashboard" (images/screenshot1.png)
+
+2. Resume Analysis
+
+"Resume Analysis" (images/screenshot2.png)
+
+3. Skill Matching Results
+
+"Skill Matching" (images/screenshot3.png)
+
+4. Improvement Suggestions
+
+"Recommendations" (images/screenshot4.png)
