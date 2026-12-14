@@ -4,7 +4,7 @@ An intelligent resume analysis application built using Python and NLP that compa
 
 🚀 Live Demo
 
-"Try AI Resume Analyzer" (YOUR_STREAMLIT_APP_URL)
+"Try AI Resume Analyzer" (https://ai-resume-analyzer-f39xdoycpe8naey7zfu5qj.streamlit.app/)
 
 ✨ Features
 
